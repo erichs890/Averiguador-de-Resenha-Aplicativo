@@ -1,0 +1,1 @@
+# Averiguador-de-Resenha-Aplicativo
